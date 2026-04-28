@@ -11,8 +11,8 @@ function ItemCard({ item, onDelete }) {
       <h3>{item.name}</h3>
       <p><strong>Category:</strong> {item.category}</p>
       <p><strong>Price:</strong> ${item.price}</p>
-      <p><strong>Description</strong>{item.description}</p>
-      <p><strong>Review</strong>{item.review}</p>
+      <p><strong>Description: </strong>{item.description}</p>
+      <p><strong>Review: </strong>{item.review}</p>
       <div className="card-actions">
         <Link className="btn secondary" to={`/edit-item/${item._id}`}>Edit</Link>
         <button className="btn danger" onClick={() => onDelete(item._id)}>

@@ -44,7 +44,7 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
         required
       />
 
-      <label>Description</label>
+      <label>Description </label>
       <textarea
         name="description"
         rows="4"
@@ -53,7 +53,7 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
         required
       />
 
-     <label>Review</label>
+     <label>Review: </label>
      <input type ="number" name="review"
         value={formData.review}
         onChange={handleChange}  min="1"  max="5"
